@@ -1,0 +1,21 @@
+{
+  "name": "buu_mini_md_1.0.0",
+  "version": "BuuMiniMD_1.0.0",
+  "description": "ES6 WA BOT LID & JID FIXED BY HONNEYBUU DEVELOPMENT TEAM",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [],
+  "author": "HonneybuuModzDevelopmentTeam",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@cacheable/memory": "^2.0.7",
+    "@cacheable/node-cache": "^2.0.1",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "pino": "^10.2.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
